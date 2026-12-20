@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/digby-ext-public-driver-route53
+ *	@Filename: sql/settings.mjs
+ *	@Date: 2026-10-31T21:59:09-07:00 (1793509149)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-20T15:09:15-08:00 (1797808155)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * Settings schema for @cldmv/digby-ext-public-driver-route53. The canonical declaration of every
  * user-controllable + cross-extension-readable setting this extension
  * exposes. Read by the slothlet leaves at src/api/route53/settings/*.mjs
